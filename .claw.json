@@ -1,4 +1,5 @@
 {
+  "model": "openai/GLM-5",
   "aliases": {
     "quick": "haiku"
   }
